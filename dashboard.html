@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <style>
+        body{
+            padding: 0;
+            margin:0;
+        }
+        .container{
+            height:100vh;
+            background-color: pink;
+            display:flex;
+
+        }
+        .slidebar{
+            height:100vh;
+            width:25vw;
+            border:1px solid black;
+            background-color:black;
+            color:white;
+            display:flex;
+            flex-direction: column;
+        }
+        .slidebar h1{
+            font-size:35px ;
+            text-align: center;
+            font-weight: 900;
+        }
+        button{
+            
+            margin-top:15px;
+            font-size: 25px;
+            font-weight: 200;
+            margin-left:vh;
+            color:white;
+            background-color: black;
+            border:none;
+        }
+        /* ..........dashboard.......... */
+        .dashboard{
+            width: 70vw;
+            text-align: center;
+            margin-top:20px;
+        }
+        .dashboard h1{
+            font-size:45px;
+            margin-top:20px;
+        }
+        .smalldivs{
+            display:flex;
+            justify-content: space-evenly;
+            
+        }
+        .cards{
+            width: 20vw;
+            height:vh;
+            background-color: antiquewhite;
+            border-radius: 10%;
+            box-shadow: 5px 5px 10px black ;
+        }
+        .cards p{
+            font-weight: 700;
+            font-size: 20px;
+            
+        }
+        .nos{
+            font-weight: 100;
+            font-size: 30px;
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="slidebar">
+            <h1>My Dashboard</h1>
+            
+               <button>Home</button>
+               <button>Settings</button>
+               <button>Messages</button>
+               <button>Notifications</button>
+               <button>Profile</button>
+               <button>Logout</button>
+             
+        </div> <div class="dashboard">
+            <h1>Welcome to the Dashboard</h1>
+            <div class="smalldivs">
+                <div class="cards">
+                    <p class="nos">45005</p>
+                    <p >Total Order</p>
+                </div>
+                <div class="cards">
+                     <p class="nos">4000</p>
+                    <p>Total Sales</p>
+                </div>
+                <div class="cards">
+                     <p class="nos">354</p>
+                    <p>Total customers</p>
+                </div>
+
+            </div>
+        </div>
+       
+    </div>
+</body>
+</html>
